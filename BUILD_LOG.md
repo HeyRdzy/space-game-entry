@@ -118,9 +118,10 @@ cutting the long burn to the Far Beacon down to forty seconds — if you dare.
    duplicate_snapshot) are for the submit step. The kit-level note (local
    kit 97 vs site 104) was NOT acted on — see "Status" above.
 3. GitHub repo: DONE in this session — https://github.com/HeyRdzy/space-game-entry
-   (public, created 2026-12-04T12:29:42Z, after opening), commit
-   8ddcd0467c574b4d3709ab4602a7dd0741c39ba8 (branch main, pushed + verified
-   on the remote), About: description + homepage
+   (public, created 2026-12-04T12:29:42Z, after opening; first content
+   commit 8ddcd0467c574b4d3709ab4602a7dd0741c39ba8 on branch main, pushed +
+   verified on the remote — submit the repo's HEAD at submit time, see
+   git log), About: description + homepage
    https://make.fun/c/best-space-exploration-game-20261204-1200 + topic
    makefun. README carries the three live make.fun badges.
 
