@@ -107,14 +107,22 @@ cutting the long burn to the Far Beacon down to forty seconds — if you dare.
 ## Blockers (coordinator)
 1. Mock judge: NOT DONE (coordinator runs it after this build; submit only
    on a WIN vs top-3 game winners or an estimated dev rank top 50).
-2. `makefun check` needs the transcripts bundle (`--transcripts
-   transcripts.tar.gz`), which is produced from this session's record at
-   bundle/submit time — the builder could not run the full pre-submit
-   check without it. Repo-side items are ready: LICENSE (MIT, from init),
-   main.ts entrypoint, snapshot caps (dossier 381,437 B), README with the
-   three live make.fun badges, .makefun/owner.json with the payout wallet.
-3. GitHub repo HeyRdzy/space-game-entry: created in this session (see
-   below); commit + push + About set in this session.
+2. `makefun check` (run 2026-12-04 ~19:30 WIB, no transcripts bundle yet):
+   PASS — competition_open, snapshot (27 files, 395,328 bytes),
+   license_osi (MIT), entrypoint (main.ts, node22),
+   repo_created_after_open (beacon root 01de1fd3…, drand round 34527579,
+   emitted 2026-12-04T12:08:21Z). FAIL — transcripts_present (no transcripts
+   uploaded yet; the bundle is produced from this session's record at
+   submit time). All other transcript checks skip without a session to
+   read. "At submission" items (repo_owner wallet, source_bundle,
+   duplicate_snapshot) are for the submit step. The kit-level note (local
+   kit 97 vs site 104) was NOT acted on — see "Status" above.
+3. GitHub repo: DONE in this session — https://github.com/HeyRdzy/space-game-entry
+   (public, created 2026-12-04T12:29:42Z, after opening), commit
+   8ddcd0467c574b4d3709ab4602a7dd0741c39ba8 (branch main, pushed + verified
+   on the remote), About: description + homepage
+   https://make.fun/c/best-space-exploration-game-20261204-1200 + topic
+   makefun. README carries the three live make.fun badges.
 
 ## Files
 - game/index.html — page shell (canvas + status line)
