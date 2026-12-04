@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberlight Survey — Chart the Kestrel Reach</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05070f; color: #dfe8ff;
+    font-family: system-ui, -apple-system, sans-serif; }
+  #wrap { max-width: none; margin: 0; padding: 0; }
+  canvas { display: block; width: 1280px; height: 720px; background: #05070f;
+    border: none; }
+  #status { padding: 8px 2px; font-size: 13px; color: #8fa3c8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="status">Loading Emberlight Survey…</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
